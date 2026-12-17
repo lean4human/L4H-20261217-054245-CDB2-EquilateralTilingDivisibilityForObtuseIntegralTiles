@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-054245-CDB2-EquilateralTilingDivisibilityForObtuseIntegralTiles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "39bdad90056ce72e63c3453da77123529520389046642b41af5e88e1f7d601b3",
+      "source": {
+        "revision": "469e86ef8ea72b14a668a2a6a547a0cb490627e8",
+        "path": "README.md",
+        "sha256": "7d930ef9d83984bfa6ce0234f1255ca9977e3cc2fc5156e1628e5e9729c011f4",
+        "authors": [
+          "Yan X Zhang"
+        ],
+        "locator": "Section 3.1, printed and PDF page 6, first sentence of Conjecture 1. Section 2.1 on page 3 gives the primitive integral normalization, and Section 3.1 on page 5 defines equiconstructibility.",
+        "prior_credit": "Zhang states the general conjecture and proves the squarefree case in Lemma 3. Bonfioli proves integrality and parity for the two equilateral invariants in Proposition 85. The primitive side-length relation and these two conditions imply the general divisibility."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $a,b,c$ be positive pairwise coprime integers with $c^2=a^2+ab+b^2$. For every equilateral triangle of real side length $S>0$ tiled by congruent triangles with side lengths $a,b,c$, there exists a positive integer $m$ such that $S=mab$.",
+          "title": "Zhang’s divisibility conjecture for equilateral tilings by integer-sided triangles with a 120-degree angle",
+          "value": "The general divisibility implies the separate divisibility-by-sixteen conjecture for tile sides five, sixteen and nineteen, whose two shorter sides have product eighty. With the area identity it ties the possible tile counts to a positive square times the product of the two sides enclosing the obtuse angle. Which multipliers occur is a separate construction question."
+        },
+        "zh": {
+          "statement": "设 $a,b,c$ 为两两互素的正整数，且 $c^2=a^2+ab+b^2$。对任意边长为正实数 $S$ 的等边三角形，如果它可以用边长为 $a,b,c$ 的全等三角形铺成，则存在正整数 $m$，使得 $S=mab$。",
+          "title": "张氏关于用含一百二十度角的整数边三角形铺砌等边三角形的边长整除猜想",
+          "value": "三边长为五、十六、十九的铺块，其两条较短边长的乘积为八十，因此一般整除结论蕴含该铺块的十六整除猜想。再结合面积等式，可知铺块数必须是钝角两邻边长的乘积乘以正整数的平方。哪些倍率能达到是另一个构造问题。"
+        }
+      }
+    }
+  }
 }
